@@ -1,17 +1,32 @@
-# store_app
+# Store App - New Trend 🛍️
 
-A new Flutter project.
+A Flutter store app that fetches products and categories from a REST API, and lets you add and update products.
 
-## Getting Started
+## Features 🚀
+- 🛒 Browse all products with custom product cards
+- 🗂️ Browse categories and view products by category
+- ➕ Add a new product
+- ✏️ Update an existing product
+- ⏳ Loading indicator while requests are running
+- 🧩 Reusable custom widgets (button, card, text field)
 
-This project is a starting point for a Flutter application.
+## Screenshots 📸
+<img src="screenshots/Screenshot_1797801147.png" width="250"> <img src="screenshots/Screenshot_1797801158.png" width="250">
 
-A few resources to get you started if this is your first Flutter project:
+## Built With 🛠️
+- Flutter & Dart
+- http (REST API requests)
+- font_awesome_flutter, modal_progress_hud_nsn, cupertino_icons
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Getting Started 💻
+```
+git clone https://github.com/nada-elasasy/StoreApp
+cd StoreApp
+flutter pub get
+flutter run
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Author ✍️
+Nada Mohamed El-Asasy
+- GitHub: [nada-elasasy](https://github.com/nada-elasasy)
+- LinkedIn: [Nada Mohamed](https://www.linkedin.com/in/nada-mohammed-174917388)
