@@ -9,6 +9,11 @@
 ![REST API](https://img.shields.io/badge/REST_API-3F51B5?style=for-the-badge)
 
 [![CI](https://github.com/nada-elasasy/StoreApp/actions/workflows/ci.yml/badge.svg)](https://github.com/nada-elasasy/StoreApp/actions/workflows/ci.yml)
+[![Release APK](https://github.com/nada-elasasy/StoreApp/actions/workflows/release.yml/badge.svg)](https://github.com/nada-elasasy/StoreApp/actions/workflows/release.yml)
+
+<a href="https://github.com/nada-elasasy/StoreApp/releases/latest/download/store_app.apk">
+  <img src="https://img.shields.io/badge/Download-Android_APK-2EA44F?style=for-the-badge&logo=android&logoColor=white" alt="Download the Android APK" />
+</a>
 
 <br />
 
@@ -59,7 +64,7 @@
 | State management | StatefulWidget and setState |
 | Networking | http |
 | Testing | flutter_test |
-| CI | GitHub Actions |
+| CI/CD | GitHub Actions |
 
 ## Project structure
 
