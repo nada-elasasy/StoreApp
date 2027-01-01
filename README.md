@@ -1,47 +1,95 @@
 <div align="center">
 
-<img src="banner.gif" width="100%" alt="Nada El-Asasy, Flutter engineer" />
+# Store App - New Trend 🛍️
 
-<img src="profile.jpg" width="150" alt="Nada El-Asasy" />
+**A Flutter store app to browse, search, filter, add and edit products from a REST API.**
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=800&color=FF6A2A&center=true&vCenter=true&width=920&height=52&lines=I+turn+any+idea+into+something+real.;A+product+people+can+open.;Flutter.+Mobile%2C+web%2C+and+Firebase." alt="I turn any idea into something real." />
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-3F51B5?style=for-the-badge)
 
-**Nada El-Asasy | ندى العساسي** turns any idea into something real. A product that exists and people can open.
+[![CI](https://github.com/nada-elasasy/StoreApp/actions/workflows/ci.yml/badge.svg)](https://github.com/nada-elasasy/StoreApp/actions/workflows/ci.yml)
+
+<br />
+
+<img src="screenshots/home.png" width="180" alt="Home" />
+<img src="screenshots/search.png" width="180" alt="Search" />
+<img src="screenshots/category.png" width="180" alt="Category filter" />
+<img src="screenshots/details.png" width="180" alt="Product details" />
+<img src="screenshots/add.png" width="180" alt="Add product" />
 
 </div>
 
-## Projects
+## Table of contents
 
-Things I built and I'm proud of.
+- [Features](#features)
+- [How it works](#how-it-works)
+- [Tech stack](#tech-stack)
+- [Project structure](#project-structure)
+- [Getting started](#getting-started)
+- [Testing](#testing)
+- [Author](#author)
 
-| Project | What it does |
+## Features
+
+| | Feature | Details |
+| --- | --- | --- |
+| 🛒 | **Product grid** | Image, title, price and rating for each product. |
+| 🔎 | **Search** | Filter products by name as you type. |
+| 🗂️ | **Categories** | One tap to show a single category. |
+| 📄 | **Details page** | Large image, description, category and rating. |
+| ➕ | **Add product** | Form with input validation. |
+| ✏️ | **Edit product** | Update any product from its details page. |
+| 🔄 | **Refresh and retry** | Pull to refresh, and retry when loading fails. |
+
+> The demo API ([fakestoreapi.com](https://fakestoreapi.com)) does not store changes, so added and edited products disappear after a refresh.
+
+## How it works
+
+1. The app requests the products from the Fake Store API.
+2. The categories are built from the loaded products.
+3. Search and category filters run on the device.
+4. Adding or editing sends a request and updates the list on screen.
+
+## Tech stack
+
+| Purpose | Tool |
 | --- | --- |
-| **[PROJECT_NAME_1](PROJECT_LINK_1)** | Short description of the project. |
-| **[PROJECT_NAME_2](PROJECT_LINK_2)** | Short description of the project. |
-| **[PROJECT_NAME_3](PROJECT_LINK_3)** | Short description of the project. |
+| Framework | Flutter and Dart |
+| State management | StatefulWidget and setState |
+| Networking | http |
+| Testing | flutter_test |
+| CI | GitHub Actions |
 
-## Stack
+## Project structure
 
-<div align="center">
+```
+lib/
+├── models/     # Product model
+├── services/   # API requests
+├── screens/    # Home, details and form pages
+├── widgets/    # Product card
+└── main.dart
+```
 
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=111111" alt="Firebase" />
-<img src="https://img.shields.io/badge/BLoC-FF6A2A?style=for-the-badge&labelColor=111111" alt="BLoC" />
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+## Getting started
 
-</div>
+```bash
+git clone https://github.com/nada-elasasy/StoreApp
+cd StoreApp
+flutter pub get
+flutter run
+```
 
-## This year
+## Testing
 
-<div align="center">
+```bash
+flutter test
+```
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=08080c&color=e4e4e7&line=ff6a2a&point=ffb040&area=true&hide_border=true&custom_title=Shipping" width="100%" alt="Contribution activity" />
+## Author
 
-</div>
+**Nada Mohamed El-Asasy**
 
-## Reach me
-
-**[YOUR_EMAIL](mailto:YOUR_EMAIL)** · **[LinkedIn](YOUR_LINKEDIN_LINK)** · **[Medium](YOUR_MEDIUM_LINK)**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:08080c,55:9a3412,100:ff6a2a&height=130&section=footer&animation=twinkling" width="100%" alt="" />
+- GitHub: [nada-elasasy](https://github.com/nada-elasasy)
+- LinkedIn: [Nada Mohamed](https://www.linkedin.com/in/nada-mohammed-174917388)
