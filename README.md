@@ -1,33 +1,47 @@
-# Store App - New Trend 🛍️
+<div align="center">
 
-A Flutter store app that fetches products and categories from a REST API, and lets you add and update products.
+<img src="banner.gif" width="100%" alt="Nada El-Asasy, Flutter engineer" />
 
-## Features 🚀
-- 🛒 Product grid with price and rating
-- 🔎 Search by name and filter by category
-- 📄 Product details page
-- ➕ Add and ✏️ edit products, with input validation
-- 🔄 Pull to refresh and retry on errors
+<img src="profile.jpg" width="150" alt="Nada El-Asasy" />
 
-## Screenshots 📸
-<img src="screenshots/home.png" width="200" alt="Home"> <img src="screenshots/search.png" width="200" alt="Search"> <img src="screenshots/details.png" width="200" alt="Product details"> <img src="screenshots/category.png" width="200" alt="Category filter"> <img src="screenshots/add.png" width="200" alt="Add product">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=800&color=FF6A2A&center=true&vCenter=true&width=920&height=52&lines=I+turn+any+idea+into+something+real.;A+product+people+can+open.;Flutter.+Mobile%2C+web%2C+and+Firebase." alt="I turn any idea into something real." />
 
-## Built With 🛠️
-- Flutter & Dart
-- http (REST API requests)
-- cupertino_icons
+**Nada El-Asasy | ندى العساسي** turns any idea into something real. A product that exists and people can open.
 
-## Getting Started 💻
-```
-git clone https://github.com/nada-elasasy/StoreApp
-cd StoreApp
-flutter pub get
-flutter run
-```
+</div>
 
-## Author ✍️
-Nada Mohamed El-Asasy
-- GitHub: [nada-elasasy](https://github.com/nada-elasasy)
-- LinkedIn: [Nada Mohamed](https://www.linkedin.com/in/nada-mohammed-174917388)
+## Projects
 
-> The demo API (fakestoreapi.com) does not store changes, so added and edited products disappear after a refresh.
+Things I built and I'm proud of.
+
+| Project | What it does |
+| --- | --- |
+| **[PROJECT_NAME_1](PROJECT_LINK_1)** | Short description of the project. |
+| **[PROJECT_NAME_2](PROJECT_LINK_2)** | Short description of the project. |
+| **[PROJECT_NAME_3](PROJECT_LINK_3)** | Short description of the project. |
+
+## Stack
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=111111" alt="Firebase" />
+<img src="https://img.shields.io/badge/BLoC-FF6A2A?style=for-the-badge&labelColor=111111" alt="BLoC" />
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+
+</div>
+
+## This year
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=08080c&color=e4e4e7&line=ff6a2a&point=ffb040&area=true&hide_border=true&custom_title=Shipping" width="100%" alt="Contribution activity" />
+
+</div>
+
+## Reach me
+
+**[YOUR_EMAIL](mailto:YOUR_EMAIL)** · **[LinkedIn](YOUR_LINKEDIN_LINK)** · **[Medium](YOUR_MEDIUM_LINK)**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:08080c,55:9a3412,100:ff6a2a&height=130&section=footer&animation=twinkling" width="100%" alt="" />
