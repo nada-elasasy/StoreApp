@@ -3,20 +3,19 @@
 A Flutter store app that fetches products and categories from a REST API, and lets you add and update products.
 
 ## Features 🚀
-- 🛒 Browse all products with custom product cards
-- 🗂️ Browse categories and view products by category
-- ➕ Add a new product
-- ✏️ Update an existing product
-- ⏳ Loading indicator while requests are running
-- 🧩 Reusable custom widgets (button, card, text field)
+- 🛒 Product grid with price and rating
+- 🔎 Search by name and filter by category
+- 📄 Product details page
+- ➕ Add and ✏️ edit products, with input validation
+- 🔄 Pull to refresh and retry on errors
 
 ## Screenshots 📸
-<img src="screenshots/Screenshot_1797801147.png" width="250"> <img src="screenshots/Screenshot_1797801158.png" width="250">
+<img src="screenshots/home.png" width="200" alt="Home"> <img src="screenshots/search.png" width="200" alt="Search"> <img src="screenshots/details.png" width="200" alt="Product details"> <img src="screenshots/category.png" width="200" alt="Category filter"> <img src="screenshots/add.png" width="200" alt="Add product">
 
 ## Built With 🛠️
 - Flutter & Dart
 - http (REST API requests)
-- font_awesome_flutter, modal_progress_hud_nsn, cupertino_icons
+- cupertino_icons
 
 ## Getting Started 💻
 ```
@@ -30,3 +29,5 @@ flutter run
 Nada Mohamed El-Asasy
 - GitHub: [nada-elasasy](https://github.com/nada-elasasy)
 - LinkedIn: [Nada Mohamed](https://www.linkedin.com/in/nada-mohammed-174917388)
+
+> The demo API (fakestoreapi.com) does not store changes, so added and edited products disappear after a refresh.

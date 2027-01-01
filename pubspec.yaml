@@ -1,5 +1,5 @@
 name: store_app
-description: "A new Flutter project."
+description: "A Flutter store app to browse, filter, add and update products."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -29,8 +29,7 @@ environment:
 # versions available, run `flutter pub outdated`.
 dependencies:
   http: ^1.6.0
-  font_awesome_flutter: ^11.0.0
-  modal_progress_hud_nsn: ^0.5.1
+
   flutter:
     sdk: flutter
 
@@ -48,6 +47,7 @@ dev_dependencies:
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
   flutter_lints: ^6.0.0
+  flutter_launcher_icons: 0.14.4
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
